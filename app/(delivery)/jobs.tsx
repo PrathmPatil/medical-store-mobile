@@ -1,0 +1,1 @@
+export { DeliveryJobsScreen as default } from '../../src/screens/deliveryPortal';

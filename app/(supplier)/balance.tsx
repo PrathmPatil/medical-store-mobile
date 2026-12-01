@@ -1,0 +1,1 @@
+export { SupplierBalanceScreen as default } from '../../src/screens/supplierPortal';

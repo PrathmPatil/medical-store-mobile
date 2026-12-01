@@ -1,0 +1,1 @@
+export { SupplierHomeScreen as default } from '../../src/screens/supplierPortal';

@@ -1,25 +1,80 @@
 {
   "expo": {
-    "name": "medical-store-mobile",
-    "slug": "medical-store-mobile",
+    "name": "PharmaCounter",
+    "slug": "pharmacounter",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/pharmacounter-icon.png",
     "userInterfaceStyle": "light",
+    "scheme": "medicalstore",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/pharmacounter-splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0b5c40"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.medicalstore.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Capture supplier invoice photos for purchase import.",
+        "NSPhotoLibraryUsageDescription": "Select invoice photos for purchase import."
+      }
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "foregroundImage": "./assets/pharmacounter-icon.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png",
+        "backgroundColor": "#f3f6f4"
       },
-      "predictiveBackGestureEnabled": false
+      "package": "com.medicalstore.mobile",
+      "usesCleartextTraffic": false,
+      "softwareKeyboardLayoutMode": "resize",
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/pharmacounter-favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "headers": {
+            "Cross-Origin-Embedder-Policy": "credentialless",
+            "Cross-Origin-Opener-Policy": "same-origin"
+          }
+        }
+      ],
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Select invoice photos for purchase import.",
+          "cameraPermission": "Capture supplier invoice photos for purchase import."
+        }
+      ],
+      "expo-font",
+      "@react-native-community/datetimepicker"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "70db6e6b-a089-4564-9534-90b9bc8e55ff"
+      }
+    },
+    "owner": "patupatil"
   }
 }

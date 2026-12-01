@@ -1,0 +1,1 @@
+export { SupplierCustomersScreen as default } from '../../src/screens/supplierPortal';

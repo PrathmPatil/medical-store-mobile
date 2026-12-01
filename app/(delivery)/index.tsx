@@ -1,0 +1,1 @@
+export { DeliveryHomeScreen as default } from '../../src/screens/deliveryPortal';

@@ -1,0 +1,1 @@
+export { SaleDetailScreen as default } from '../../../src/screens/sales';

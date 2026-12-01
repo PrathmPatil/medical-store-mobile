@@ -1,0 +1,1 @@
+export { MedicineDetailScreen as default } from '../../../src/screens/medicines';
